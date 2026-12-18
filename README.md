@@ -3,12 +3,15 @@
 > AI를 커닝 도구가 아닌 **1:1 러닝메이트**로.
 > PDF 한 권으로 요약 → 질의응답 → 10문제 진단 → 약점 보완 → 강좌 추천 → 7일 학습 처방까지 이어지는 자기주도 학습 에이전트입니다.
 
+<img src="docs/images/architecture.png" width="720" alt="EduMind 시스템 아키텍처" />
+
 ## 개요
 
 | 항목 | 내용 |
 |---|---|
 | 개발 기간 | 2026.11.01 ~ 2026.11.18 |
 | 개발 인원 | 1명 (박예린) |
+| 자료 | [발표 자료 (PDF)](EduMind_AI_%EC%8B%9C%EB%8C%80%EC%9D%98_%EC%9E%90%EA%B8%B0%EC%A3%BC%EB%8F%84_%ED%95%99%EC%8A%B5_%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8_%EB%B0%95%EC%98%88%EB%A6%B0.pdf) |
 | 주요 기술 | LangGraph · PydanticAI(gpt-5-nano) · LangChain RAG(FAISS) · ChromaDB · bge-m3 · Tavily · Streamlit |
 
 ## 주요 기능
