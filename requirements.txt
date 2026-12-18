@@ -1,0 +1,22 @@
+# UI
+streamlit>=1.37
+
+# 에이전트 코어 (원본 Colab !pip 목록과 동일)
+# 버전은 Colab에서 `pip freeze`로 확인한 값으로 고정하는 것을 권장합니다.
+langgraph
+langgraph-checkpoint-sqlite
+langchain
+langchain-community
+langchain-core
+langchain-text-splitters
+chromadb
+sentence-transformers
+torch
+pymupdf4llm
+pymupdf
+faiss-cpu
+pydantic-ai
+tavily-python
+numpy
+python-dotenv
+nest_asyncio

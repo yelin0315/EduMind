@@ -1,0 +1,8 @@
+.env
+data/
+*.sqlite
+*.sqlite3
+chroma_kmooc_db/
+uploaded_pdfs/
+__pycache__/
+.ipynb_checkpoints/
