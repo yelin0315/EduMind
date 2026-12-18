@@ -7,7 +7,7 @@
 
 | 항목 | 내용 |
 |---|---|
-| 개발 기간 | 2026.11 |
+| 개발 기간 | 2026.11.01 ~ 2026.11.18 |
 | 개발 인원 | 1명 (박예린) |
 | 주요 기술 | LangGraph · PydanticAI(gpt-5-nano) · LangChain RAG(FAISS) · ChromaDB · bge-m3 · Tavily · Streamlit |
 
